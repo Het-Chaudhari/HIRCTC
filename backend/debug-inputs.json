@@ -1,0 +1,149 @@
+[
+  {
+    "index": 28,
+    "type": "text",
+    "placeholder": "",
+    "name": "",
+    "id": "",
+    "className": "ng-tns-c58-8 ui-inputtext ui-widget ui-state-default ui-corner-all ui-autocomplete-input ng-star-inserted",
+    "ariaLabel": "",
+    "value": "",
+    "visible": true,
+    "rect": {
+      "x": 115,
+      "y": 286,
+      "width": 267.5,
+      "height": 40.8515625,
+      "top": 286,
+      "right": 382.5,
+      "bottom": 326.8515625,
+      "left": 115
+    }
+  },
+  {
+    "index": 29,
+    "type": "text",
+    "placeholder": "",
+    "name": "",
+    "id": "",
+    "className": "ng-tns-c58-9 ui-inputtext ui-widget ui-state-default ui-corner-all ui-autocomplete-input ng-star-inserted",
+    "ariaLabel": "",
+    "value": "",
+    "visible": true,
+    "rect": {
+      "x": 115,
+      "y": 356.8515625,
+      "width": 267.5,
+      "height": 40.8515625,
+      "top": 356.8515625,
+      "right": 382.5,
+      "bottom": 397.703125,
+      "left": 115
+    }
+  },
+  {
+    "index": 30,
+    "type": "text",
+    "placeholder": "",
+    "name": "",
+    "id": "",
+    "className": "ng-tns-c59-10 ui-inputtext ui-widget ui-state-default ui-corner-all ng-star-inserted",
+    "ariaLabel": "",
+    "value": "13/09/2025",
+    "visible": true,
+    "rect": {
+      "x": 412.5,
+      "y": 286,
+      "width": 182.5,
+      "height": 40.8515625,
+      "top": 286,
+      "right": 595,
+      "bottom": 326.8515625,
+      "left": 412.5
+    }
+  },
+  {
+    "index": 33,
+    "type": "checkbox",
+    "placeholder": "",
+    "name": "concessionBooking",
+    "id": "concessionBooking",
+    "className": "css-checkbox ng-untouched ng-pristine ng-valid",
+    "ariaLabel": "Check for DIVYAANG Concession Booking.",
+    "value": "on",
+    "visible": true,
+    "rect": {
+      "x": -9900,
+      "y": 497.125,
+      "width": 510,
+      "height": 15,
+      "top": 497.125,
+      "right": -9390,
+      "bottom": 512.125,
+      "left": -9900
+    }
+  },
+  {
+    "index": 34,
+    "type": "checkbox",
+    "placeholder": "",
+    "name": "dateSpecific",
+    "id": "dateSpecific",
+    "className": "css-checkbox ng-untouched ng-pristine ng-valid",
+    "ariaLabel": "Check to fetch trains runs on other days than you are searching for.",
+    "value": "on",
+    "visible": true,
+    "rect": {
+      "x": -9900,
+      "y": 497.125,
+      "width": 510,
+      "height": 15,
+      "top": 497.125,
+      "right": -9390,
+      "bottom": 512.125,
+      "left": -9900
+    }
+  },
+  {
+    "index": 35,
+    "type": "checkbox",
+    "placeholder": "",
+    "name": "availableBerth",
+    "id": "availableBerth",
+    "className": "css-checkbox ng-untouched ng-pristine ng-valid",
+    "ariaLabel": "Check for Available Vacant Berth",
+    "value": "on",
+    "visible": true,
+    "rect": {
+      "x": -9900,
+      "y": 520.125,
+      "width": 510,
+      "height": 15,
+      "top": 520.125,
+      "right": -9390,
+      "bottom": 535.125,
+      "left": -9900
+    }
+  },
+  {
+    "index": 36,
+    "type": "checkbox",
+    "placeholder": "",
+    "name": "passBooking",
+    "id": "passBooking",
+    "className": "css-checkbox ng-untouched ng-pristine ng-valid",
+    "ariaLabel": "Check for pass Booking",
+    "value": "on",
+    "visible": true,
+    "rect": {
+      "x": -9900,
+      "y": 520.125,
+      "width": 510,
+      "height": 15,
+      "top": 520.125,
+      "right": -9390,
+      "bottom": 535.125,
+      "left": -9900
+    }
+  }
+]

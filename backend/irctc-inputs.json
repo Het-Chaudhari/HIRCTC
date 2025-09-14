@@ -1,0 +1,20 @@
+[
+  {
+    "placeholder": "Type or Ask Disha...",
+    "ariaLabel": "Query textbox",
+    "id": "",
+    "name": null,
+    "type": "text",
+    "display": "inline-block",
+    "visible": true
+  },
+  {
+    "placeholder": "Enter mobile number",
+    "ariaLabel": null,
+    "id": "",
+    "name": null,
+    "type": "text",
+    "display": "block",
+    "visible": true
+  }
+]
